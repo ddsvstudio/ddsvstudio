@@ -1,32 +1,33 @@
 ### Hi, I'm Daffa 👋
 
-Saya seorang **Full-Stack Web Developer** yang fokus membangun aplikasi web yang cepat, rapi, dan mudah digunakan. Saat ini saya aktif mengeksplorasi arsitektur frontend modern dan pengembangan API.
+I'm a **Web Developer** based in Depok, Indonesia — building clean, modern web apps and digital products at **DDSV Studio**.
 
-- 🔭 Sedang mengerjakan: **[Nama Proyek](https://link-proyek.com)** — deskripsi singkat 1 kalimat.
-- 🌱 Fokus saat ini: Next.js, TypeScript, dan optimasi performa web.
-- 💼 Terbuka untuk peluang kerja / kolaborasi proyek freelance.
+- 🔭 Currently building: **[Smart Attendance Web App (PWA)](https://github.com/ddsvstudio/smart-attendance-web)** — Flask-based student attendance system with GPS validation, dark mode, and automated Excel reporting.
+- 🌱 Currently exploring: full-stack web development, clean UI/UX, and lightweight self-hosted deployment.
+- 💼 Open to internships, freelance projects, and collaborations.
 
 ---
 
 ### Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,postgres,git)](https://skillicons.dev)
-
-*(Ubah kode ikon setelah `?i=` sesuai stack kamu)*
+[![My Skills](https://skillicons.dev/icons?i=py,flask,html,css,js,tailwind,git,vscode,linux)](https://skillicons.dev)
 
 ---
 
-### Featured Projects
+### Featured Project
 
-| Proyek | Deskripsi | Demo |
+| Project | Description | Highlights |
 | :--- | :--- | :--- |
-| **[Nama Proyek 1](https://github.com/username/repo-1)** | Aplikasi manajemen tugas dengan autentikasi & realtime sync. | [Live Demo](https://demo-1.vercel.app) |
-| **[Nama Proyek 2](https://github.com/username/repo-2)** | REST API e-commerce lengkap dengan dokumentasi Swagger. | [Docs](https://demo-2.com) |
+| **[Smart Attendance Web (PWA)](https://github.com/ddsvstudio/smart-attendance-web)** | Web-based student attendance system with PIN rotation, selfie verification, GPS geofencing, dark/light mode, and multi-sheet Excel export. | Python · Flask · PWA · OpenPyXL · Pillow |
 
 ---
 
 ### Connect with Me
 
-- LinkedIn: [linkedin.com/in/username](https://linkedin.com/in/username)
-- Portfolio: [namakamu.com](https://namakamu.com)
+- GitHub: [@ddsvstudio](https://github.com/ddsvstudio)
+
+<!-- Hapus tanda komentar di bawah dan isi dengan link asli kamu jika sudah siap:
+- itch.io: [DDSV Studio](https://namatoko.itch.io)
+- LinkedIn: [Muhammad Daffa Ulhaq](https://linkedin.com/in/username-kamu)
 - Email: emailkamu@gmail.com
+-->
