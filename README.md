@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Daffa 👋
 
-<!--
-**Ddsser6/Ddsser6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya seorang **Full-Stack Web Developer** yang fokus membangun aplikasi web yang cepat, rapi, dan mudah digunakan. Saat ini saya aktif mengeksplorasi arsitektur frontend modern dan pengembangan API.
 
-Here are some ideas to get you started:
+- 🔭 Sedang mengerjakan: **[Nama Proyek](https://link-proyek.com)** — deskripsi singkat 1 kalimat.
+- 🌱 Fokus saat ini: Next.js, TypeScript, dan optimasi performa web.
+- 💼 Terbuka untuk peluang kerja / kolaborasi proyek freelance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,postgres,git)](https://skillicons.dev)
+
+*(Ubah kode ikon setelah `?i=` sesuai stack kamu)*
+
+---
+
+### Featured Projects
+
+| Proyek | Deskripsi | Demo |
+| :--- | :--- | :--- |
+| **[Nama Proyek 1](https://github.com/username/repo-1)** | Aplikasi manajemen tugas dengan autentikasi & realtime sync. | [Live Demo](https://demo-1.vercel.app) |
+| **[Nama Proyek 2](https://github.com/username/repo-2)** | REST API e-commerce lengkap dengan dokumentasi Swagger. | [Docs](https://demo-2.com) |
+
+---
+
+### Connect with Me
+
+- LinkedIn: [linkedin.com/in/username](https://linkedin.com/in/username)
+- Portfolio: [namakamu.com](https://namakamu.com)
+- Email: emailkamu@gmail.com
