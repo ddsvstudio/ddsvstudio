@@ -26,7 +26,6 @@ I'm a **Web Developer** based in Depok, Indonesia — building clean, modern web
 
 - GitHub: [@ddsvstudio](https://github.com/ddsvstudio)
 - itch.io: [DDSV Studio](https://ddsv-studio.itch.io/)
-- Email: hiuomponk2108@gmail.com
 
 <!-- Hapus tanda komentar di bawah dan isi dengan link asli kamu jika sudah siap:
 - itch.io: [DDSV Studio](https://namatoko.itch.io)
