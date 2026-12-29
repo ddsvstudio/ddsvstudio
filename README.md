@@ -10,7 +10,7 @@ I'm a **Web Developer** based in Depok, Indonesia — building clean, modern web
 
 ### Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,flask,html,css,js,tailwind,git,vscode,linux)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,flask,html,css,node,js,tailwind,git,vscode,linux)](https://skillicons.dev)
 
 ---
 
